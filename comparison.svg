@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-labelledby="title">
+<rect width="940" height="470" rx="14" fill="#f5f8fa"/>
+<title id="title">Monthly Treasury curve reconstruction error in basis points</title>
+<text x="36.0" y="46.0" font-family="Arial,sans-serif" font-size="29" fill="#162f46" font-weight="700" text-anchor="start">A single parallel move missed the April spike</text>
+<text x="36.0" y="79.0" font-family="Arial,sans-serif" font-size="19" fill="#486175" font-weight="400" text-anchor="start">2025 monthly reconstruction RMSE in basis points   /   Lower is better</text>
+<circle cx="44.0" cy="114.0" r="8" fill="#b04c19" stroke="#fff" stroke-width="2"/>
+<text x="61.0" y="120.0" font-family="Arial,sans-serif" font-size="18" fill="#b04c19" font-weight="700" text-anchor="start">Parallel shift</text>
+<circle cx="290.0" cy="114.0" r="8" fill="#486175" stroke="#fff" stroke-width="2"/>
+<text x="307.0" y="120.0" font-family="Arial,sans-serif" font-size="18" fill="#486175" font-weight="700" text-anchor="start">Two factors</text>
+<circle cx="518.0" cy="114.0" r="8" fill="#006e69" stroke="#fff" stroke-width="2"/>
+<text x="535.0" y="120.0" font-family="Arial,sans-serif" font-size="18" fill="#006e69" font-weight="700" text-anchor="start">Three factors</text>
+<text x="62.0" y="402.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">0</text>
+<line x1="82.0" x2="875.0" y1="396.0" y2="396.0" stroke="#cedae2" stroke-width="1"/>
+<text x="62.0" y="347.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">1</text>
+<line x1="82.0" x2="875.0" y1="341.0" y2="341.0" stroke="#cedae2" stroke-width="1"/>
+<text x="62.0" y="292.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">2</text>
+<line x1="82.0" x2="875.0" y1="286.0" y2="286.0" stroke="#cedae2" stroke-width="1"/>
+<text x="62.0" y="237.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">3</text>
+<line x1="82.0" x2="875.0" y1="231.0" y2="231.0" stroke="#cedae2" stroke-width="1"/>
+<text x="62.0" y="182.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">4</text>
+<line x1="82.0" x2="875.0" y1="176.0" y2="176.0" stroke="#cedae2" stroke-width="1"/>
+<text x="82.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Jan</text>
+<text x="154.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Feb</text>
+<text x="226.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Mar</text>
+<text x="298.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Apr</text>
+<text x="370.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">May</text>
+<text x="442.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Jun</text>
+<text x="514.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Jul</text>
+<text x="586.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Aug</text>
+<text x="658.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Sep</text>
+<text x="730.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Oct</text>
+<text x="802.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Nov</text>
+<text x="874.0" y="432.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">Dec</text>
+<line x1="82.0" x2="154.0" y1="299.7" y2="288.2" stroke="#b04c19" stroke-width="3"/>
+<line x1="154.0" x2="226.0" y1="288.2" y2="300.2" stroke="#b04c19" stroke-width="3"/>
+<line x1="226.0" x2="298.0" y1="300.2" y2="167.3" stroke="#b04c19" stroke-width="3"/>
+<line x1="298.0" x2="370.0" y1="167.3" y2="286.4" stroke="#b04c19" stroke-width="3"/>
+<line x1="370.0" x2="442.0" y1="286.4" y2="304.7" stroke="#b04c19" stroke-width="3"/>
+<line x1="442.0" x2="514.0" y1="304.7" y2="307.3" stroke="#b04c19" stroke-width="3"/>
+<line x1="514.0" x2="586.0" y1="307.3" y2="270.9" stroke="#b04c19" stroke-width="3"/>
+<line x1="586.0" x2="658.0" y1="270.9" y2="308.8" stroke="#b04c19" stroke-width="3"/>
+<line x1="658.0" x2="730.0" y1="308.8" y2="329.9" stroke="#b04c19" stroke-width="3"/>
+<line x1="730.0" x2="802.0" y1="329.9" y2="333.3" stroke="#b04c19" stroke-width="3"/>
+<line x1="802.0" x2="874.0" y1="333.3" y2="319.7" stroke="#b04c19" stroke-width="3"/>
+<circle cx="298.0" cy="167.3" r="8" fill="#b04c19" stroke="#fff" stroke-width="2"/>
+<line x1="82.0" x2="154.0" y1="353.6" y2="350.4" stroke="#486175" stroke-width="3"/>
+<line x1="154.0" x2="226.0" y1="350.4" y2="349.5" stroke="#486175" stroke-width="3"/>
+<line x1="226.0" x2="298.0" y1="349.5" y2="317.1" stroke="#486175" stroke-width="3"/>
+<line x1="298.0" x2="370.0" y1="317.1" y2="338.9" stroke="#486175" stroke-width="3"/>
+<line x1="370.0" x2="442.0" y1="338.9" y2="345.2" stroke="#486175" stroke-width="3"/>
+<line x1="442.0" x2="514.0" y1="345.2" y2="353.1" stroke="#486175" stroke-width="3"/>
+<line x1="514.0" x2="586.0" y1="353.1" y2="332.9" stroke="#486175" stroke-width="3"/>
+<line x1="586.0" x2="658.0" y1="332.9" y2="327.3" stroke="#486175" stroke-width="3"/>
+<line x1="658.0" x2="730.0" y1="327.3" y2="357.1" stroke="#486175" stroke-width="3"/>
+<line x1="730.0" x2="802.0" y1="357.1" y2="351.9" stroke="#486175" stroke-width="3"/>
+<line x1="802.0" x2="874.0" y1="351.9" y2="350.3" stroke="#486175" stroke-width="3"/>
+<circle cx="298.0" cy="317.1" r="8" fill="#486175" stroke="#fff" stroke-width="2"/>
+<line x1="82.0" x2="154.0" y1="366.0" y2="356.6" stroke="#006e69" stroke-width="3"/>
+<line x1="154.0" x2="226.0" y1="356.6" y2="357.9" stroke="#006e69" stroke-width="3"/>
+<line x1="226.0" x2="298.0" y1="357.9" y2="347.2" stroke="#006e69" stroke-width="3"/>
+<line x1="298.0" x2="370.0" y1="347.2" y2="349.2" stroke="#006e69" stroke-width="3"/>
+<line x1="370.0" x2="442.0" y1="349.2" y2="354.9" stroke="#006e69" stroke-width="3"/>
+<line x1="442.0" x2="514.0" y1="354.9" y2="366.5" stroke="#006e69" stroke-width="3"/>
+<line x1="514.0" x2="586.0" y1="366.5" y2="349.9" stroke="#006e69" stroke-width="3"/>
+<line x1="586.0" x2="658.0" y1="349.9" y2="352.6" stroke="#006e69" stroke-width="3"/>
+<line x1="658.0" x2="730.0" y1="352.6" y2="366.7" stroke="#006e69" stroke-width="3"/>
+<line x1="730.0" x2="802.0" y1="366.7" y2="357.2" stroke="#006e69" stroke-width="3"/>
+<line x1="802.0" x2="874.0" y1="357.2" y2="357.6" stroke="#006e69" stroke-width="3"/>
+<circle cx="298.0" cy="347.2" r="8" fill="#006e69" stroke="#fff" stroke-width="2"/>
+<text x="319.0" y="162.0" font-family="Arial,sans-serif" font-size="18" fill="#b04c19" font-weight="700" text-anchor="start">4.16 bp</text>
+</svg>
